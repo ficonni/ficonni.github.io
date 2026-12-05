@@ -26,18 +26,18 @@ body {
 
 h1 {
 
-  color: var(--cyan);
+  color: var(--green);
   text-align: center;
 }
 h2 {
-  color: var(--green);
+  color: var(--cyan);
   text-align:center;
 }
 
 
 em {
   font-size: normal;
-  color: var(--green);
+  color: var(--yellow);
 }
 
 li {
