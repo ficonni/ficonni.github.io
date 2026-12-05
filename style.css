@@ -18,7 +18,7 @@ body {
   margin-left: auto;
   margin-right: auto;
   padding: 0 1.25rem; /* Prevents text from sticking to mobile screen edges */
-  font-family: 'IosevkaTermSlab Nerd Font Mono', monospace;
+  font-family: 'IosevkaTermSlab Nerd Font', monospace;
   font-size: 14px;
   text-align: left;
   /* ... rest of your body styles */
