@@ -1,12 +1,12 @@
 /* Everforest Dark Medium Color Palette */
 :root {
-  --bg: #222020;
-  --fg: #ffb000;
-  --green: #b37b00;
-  --yellow: #ffb000;
-  --blue: #804d00;
-  --red: #d93b00;
-  --purple: #a65c00;
+  --bg: #282828;
+  --fg: #ebdbb2;
+  --green: #b8bb26;
+  --yellow: #fabd2f;
+  --blue: #83a598;
+  --red: #fb4934;
+  --purple: #d3869b;
 }
 
 body {
