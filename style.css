@@ -8,6 +8,7 @@
   --red: #fb4934;
   --purple: #d3869b;
   --cyan: #8ec07c;
+  --hilight:#fbf1c7;
 }
 
 body {
@@ -41,7 +42,7 @@ em {
 }
 
 li {
-  color: var(--green);
+  color: var(--hilight);
 }
 /* Optional: styling links to match the palette */
 a {
