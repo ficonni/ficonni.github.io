@@ -35,6 +35,10 @@ h2 {
   text-align:center;
 }
 
+h3 {
+  color: var(--hilight);
+  text-align:center;
+}
 
 em {
   font-size: normal;
